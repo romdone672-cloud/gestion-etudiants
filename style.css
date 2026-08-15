@@ -1,0 +1,21 @@
+body {
+    background-color: #f4f6f9;
+}
+
+.card {
+    border-radius: 12px;
+}
+
+.table thead {
+    background-color: #1a33d6;
+}
+
+.btn-primary {
+    background-color: #1a33d6;
+    border-color: #1a33d6;
+}
+
+.btn-primary:hover {
+    background-color: #142aa8;
+    border-color: #142aa8;
+}
